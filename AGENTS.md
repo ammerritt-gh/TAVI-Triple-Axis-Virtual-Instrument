@@ -43,7 +43,7 @@ TAVI is software facilities and students rely on: not single-user hobby software
 
 ### Triple-Axis Spectrometer Flow
 
-TAVI models a TAS instrument with source, monochromator, sample, analyzer, and detector stages. Angles follow the ILL numbering: A2 monochromator 2θ, A3 sample rotation (the turntable, NICOS `sth`), A4 sample 2θ, A6 analyzer 2θ, with A1 and A5 the derived read-only Bragg angles (half of A2 and A6); the turntable carries two tilt arcs sgl/sgu. Every public surface names quantities by canonical ID from `tavi/quantities.py`; the controller's launch keys still use older internal names (`mtt`/`stt`/`omega`/`att`), pinned on `WIP.md` for a rename. For physics and geometry details, read `docs/INSTRUMENT_LAYOUT.md`.
+TAVI models a TAS instrument with source, monochromator, sample, analyzer, and detector stages. Angles follow the ILL numbering: A2 monochromator 2θ, A3 sample rotation (the turntable, NICOS `sth`), A4 sample 2θ, A6 analyzer 2θ, with A1 and A5 the derived read-only Bragg angles (half of A2 and A6); the turntable carries two tilt arcs sgl/sgu. Every public surface names quantities by canonical ID from `tavi/quantities.py`; the controller's launch keys still use older internal names (`mtt`/`stt`/`omega`/`att`) until they are renamed. For physics and geometry details, read `docs/INSTRUMENT_LAYOUT.md`.
 
 ### McStasScript Instrument Generation
 
@@ -297,7 +297,7 @@ API scan submissions are always validated before queueing (parse, budget, per-po
 
 ## Documentation
 
-The documentation standard is shared (`doc-audit` skill); only this repository's deviations are recorded here. The map is `docs/READING_GUIDE.md`; the board is `WIP.md`; the goals file is `DESIGN_GOALS.md` (operator-written body). `docs/transcripts/` holds verbatim session records and `docs/feedback/` session feedback records; both are committed and never edited.
+The documentation standard is shared (`doc-audit` skill); only this repository's deviations are recorded here. The map is `docs/READING_GUIDE.md`; the goals file is `DESIGN_GOALS.md` (operator-written body). `docs/transcripts/` holds verbatim session records and `docs/feedback/` session feedback records; both are committed and never edited.
 
 ```doc-audit
 profile: complex
@@ -319,7 +319,7 @@ not-docs: instruments/panda/references/2026-09-09__mlz-panda-page__v01.md  # dat
 stale: "45-field"  # the parameter table is 52/53/54 writable (49 common) plus four read-only per instrument since the nine source fields; corrected 2026-10-16
 not-docs: changelog.d/   # release fragments, harvested and deleted
 not-docs: CHANGELOG.md   # generated release artifact
-exempt: banner README.md  # public front page; status is tracked in WIP.md, not shown to visitors
+exempt: banner README.md  # public front page; status is not shown to visitors
 ```
 
 ---
