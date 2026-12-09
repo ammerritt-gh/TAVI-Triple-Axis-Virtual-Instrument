@@ -1792,7 +1792,7 @@ are variable.
 Moved here at closeout from the retired `docs/HANDOFF-crystal-bending.md`
 and `docs/PLAN-crystal-bending-landing.md`; the branch
 `crystal-bending-generality` merged as `38aa33fa`. The client contract is
-`docs/API_USER_GUIDE.md`, "Crystal curvature". Open follow-ups are TODO.md
+`docs/API_USER_GUIDE.md`, "Crystal curvature". Open follow-ups are
 rows that point at §22.10.
 
 ### 22.1 What landed
@@ -2066,7 +2066,7 @@ D28 (P3) a test asserting absolute semantics under a docstring claiming the
     docstring in test_curvature_relative_scan_travel.py, puma/model.py's
     effective_curvature_axis and descriptor.py's fixed_curvature corrected.
 
-Deferred, pinned (TODO.md at merge):
+Deferred, pinned (at merge):
 - A zero-step or wrong-sign step returns (var, message) from the validator
   and `_scan_command_issues` files it as neither hard nor soft (only "⚠"
   messages are soft), so the Run gate does not block it; the dock's live
