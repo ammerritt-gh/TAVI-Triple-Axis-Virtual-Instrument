@@ -333,3 +333,12 @@ committed DFT grid; API `force` clears soft scan-command issues only).*
 
 - 2026-09-30 · skill: an external_unit payload must ask ChatGPT to name the revision SHA on line 1, or `acs-job submit` refuses its reply.
 - 2026-10-19 · skill: a release run's commits come from release.py, so its T2 job has no candidate: it ends by cancel with an amendment; main-only commits mid-run need `handoff`, then `bind --handoff`.
+
+## Declarations
+
+Read by the acs runtime (`acs-job`): the test command land runs, and the Handbook UI set this repository marks.
+
+```acs
+test-command: "%USERPROFILE%\AppData\Local\micromamba\micromamba.exe" run -n tavi-dev python -m pytest tests -q -ra
+handbook-sets: ui-professional
+```
